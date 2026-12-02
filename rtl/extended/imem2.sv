@@ -1,7 +1,8 @@
+
 /////////////////////////////////////////////////////////////////////
 // Design unit: imem
 //            :
-// File name  : imem.sv
+// File name  : imem2.sv
 //            :
 // Description: Instruction memory for basic processor
 //            : including simple program
@@ -28,12 +29,11 @@ module imem #(parameter WORD_W = 8, OP_W = 3)
 
 `include "opcodes.svh"
 
-
 always_comb
   begin
   Idata = 0;
   case (Iaddress)
-  
+
     0: Idata = {`LOAD, 5'd31};
     1: Idata = {`XORI, 5'b01111};
     2: Idata = {`STORE, 5'd30};
@@ -58,8 +58,8 @@ always_comb
     21: Idata = {`LOAD, 5'd30};
     22: Idata = {`XORI, 5'b10011};
     23: Idata = {`STORE, 5'd30};
-    24: Idata = {`BME, 5'd0}
-    
+    24: Idata = {`BNE, 5'd0};
+
     default: Idata = 0;         //rest of ROM is 0
   endcase
   end

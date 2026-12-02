@@ -61,7 +61,7 @@ always_comb
 
 pc #(.WORD_W(WORD_W), .OP_W(OP_W)) pc0 (.*);
 
-imem2 #(.WORD_W(WORD_W), .OP_W(OP_W)) imem0 (.*);
+imem_cpu2 #(.WORD_W(WORD_W), .OP_W(OP_W)) imem0 (.*);
 
 ir #(.WORD_W(WORD_W), .OP_W(OP_W)) ir0  (.*);
 
@@ -78,8 +78,10 @@ sevenseg d1 (.digit(digits[7:4]), .seg(disp1));
 
 buffer #(.WORD_W(WORD_W), .OP_W(OP_W)) buf0 (.*);
 
-
-//This line needs to be modified
-always_comb Rdata = Mdata;
+always_comb
+  if (Daddress == (2**(WORD_W-OP_W) - 1))
+    Rdata = Sdata;
+  else
+    Rdata = Mdata;
     
 endmodule

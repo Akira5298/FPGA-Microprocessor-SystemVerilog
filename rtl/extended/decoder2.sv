@@ -87,7 +87,13 @@ always_comb
                      ALU_REG = 1'b1;
                      ALU_add = 1'b1;
                      end
-              `XOR:  begin
+             `XOR:  begin
+                     load_REG = 1'b1;
+                     ALU_REG = 1'b1;
+                     ALU_xor = 1'b1;
+                     end
+             `XORI: begin
+                     IMM = 1'b1;
                      load_REG = 1'b1;
                      ALU_REG = 1'b1;
                      ALU_xor = 1'b1;

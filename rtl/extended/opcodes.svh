@@ -20,10 +20,11 @@
 //            : Version 2.0 01/05/24
 /////////////////////////////////////////////////////////////////////
 
-`define XOR 3'b110
 `define LOAD 3'b000
 `define STORE 3'b001
 `define ADD 3'b010
 `define SUB 3'b011
 `define BNE 3'b100
 `define ADDI 3'b101
+`define XOR 3'b110
+`define XORI 3'b111

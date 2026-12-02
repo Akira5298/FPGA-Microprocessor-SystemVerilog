@@ -61,7 +61,7 @@ always_comb
     Rdata = Sdata;
   else
     Rdata = Mdata;
-  end
+
 
 alu #(.WORD_W(WORD_W)) alu0 (.ALU_xor(ALU_xor), .*);
 decoder #(.OP_W(OP_W)) decoder0 (.ALU_xor(ALU_xor), .*);
@@ -69,13 +69,9 @@ decoder #(.OP_W(OP_W)) decoder0 (.ALU_xor(ALU_xor), .*);
 
 pc #(.WORD_W(WORD_W), .OP_W(OP_W)) pc0 (.*);
 
-imem2 #(.WORD_W(WORD_W), .OP_W(OP_W)) imem0 (.*);
+imem #(.WORD_W(WORD_W), .OP_W(OP_W)) imem0 (.*);
 
 ir #(.WORD_W(WORD_W), .OP_W(OP_W)) ir0  (.*);
-
-decoder3 #(.OP_W(OP_W)) decoder0  (.*);
-
-alu3 #(.WORD_W(WORD_W)) alu0 (.*);
 
 dmem #(.WORD_W(WORD_W), .OP_W(OP_W)) dmem0 (.*);
 
