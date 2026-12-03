@@ -7,7 +7,7 @@ Developed from the **ELEC1313 Digital Systems / D11 microprocessor laboratory** 
 > **Verification status:** The baseline and extended processor programs described below passed their respective **Icarus Verilog simulations**. The photographs and video document an **earlier laboratory implementation** on the Terasic DE1-SoC; the later XOR/decryption extensions have **not** been tested on the physical FPGA board.
 
 <p align="center">
-  <img src="images/hardware/fpga-board-running.webp" alt="Terasic DE1-SoC FPGA board displaying 02 during the original laboratory" width="760">
+  <img src="images/hardware/fpga-board-running.JPG" alt="Terasic DE1-SoC FPGA board displaying 02 during the original laboratory" width="760">
 </p>
 
 ## Highlights
@@ -25,7 +25,7 @@ Developed from the **ELEC1313 Digital Systems / D11 microprocessor laboratory** 
 The CPU is built from small SystemVerilog modules for the program counter, instruction memory, instruction register, decoder, ALU/data register, data memory, input buffer, output register, and seven-segment decoders. The decoder sequences each instruction through **fetch** and **execute** phases.
 
 <p align="center">
-  <img src="images/architecture/cpu3-detailed-architecture.webp" alt="Functional CPU3 architecture showing the instruction path, ALU, data memory, switches and seven-segment output" width="510">
+  <img src="images/architecture/cpu3-architecture.png" alt="Functional CPU3 architecture showing the instruction path, ALU, data memory, switches and seven-segment output" width="510">
 </p>
 
 *Functional datapath overview, not a post-synthesis or gate-level schematic.* [Alternative simplified diagram (SVG)](images/architecture/cpu3-simplified-architecture.svg).
@@ -278,21 +278,19 @@ The round-trip test confirms this property by decrypting all eight values and re
 The original processor was exercised on the **Terasic DE1-SoC (Cyclone V SoC FPGA)** in the university laboratory. The photographs show the earlier hardware revision and an active two-digit seven-segment display.
 
 <p align="center">
-  <img src="images/hardware/fpga-board-zoomout.webp" alt="Original DE1-SoC laboratory setup with USB and power connected" width="740">
+  <img src="images/hardware/fpga-board-zoomout.jpeg" alt="Original DE1-SoC laboratory setup with USB and power connected" width="740">
 </p>
 
 <details>
 <summary>Closer view of the running board</summary>
 
-![Original DE1-SoC board displaying 02](images/hardware/fpga-board-running.webp)
+![Original DE1-SoC board displaying 02](images/hardware/fpga-board-running.JPG)
 
 </details>
 
 ### Push-button and display demonstration
 
-[![Preview of original FPGA laboratory video showing the board and push-button input](images/hardware/fpga-clock-demo-poster.webp)](images/hardware/fpga-clock-demo.mp4)
-
-**[Watch the original FPGA lab video (MP4)](images/hardware/fpga-clock-demo.mp4)** — shows the push-button being used and the seven-segment value changing.
+**[Watch the original FPGA lab video (MOV)](images/hardware/fpga-clock-demo.MOV)** — shows the push-button being used and the seven-segment value changing.
 
 > The photographs and video are from an **earlier board-based implementation**. The expanded XOR instructions, eight-character decryption program, and round-trip tests were subsequently **verified in simulation**; the latest version has **not** been programmed onto the DE1-SoC for a new hardware test.
 
