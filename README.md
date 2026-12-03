@@ -307,7 +307,7 @@ The original processor was exercised on the **Terasic DE1-SoC (Cyclone V SoC FPG
 
 ## Board reference documentation
 
-The repository includes the manufacturer's **[Terasic DE1-SoC User Manual (PDF)](doc/DE1_SoC_User_Manual%283%29.pdf)** in the `doc/` folder. It is a hardware reference, not project-authored documentation. It covers the Cyclone V SoC development board, board configuration, peripherals, and pin assignments. For this processor, the most relevant sections are **3.6.1** (push-buttons and slide switches) and **3.6.2** (seven-segment displays).
+The repository includes the manufacturer's **[Terasic DE1-SoC User Manual (PDF)](doc/DE1_SoC_User_Manual.pdf)** in the `doc/` folder. It is a hardware reference, not project-authored documentation. It covers the Cyclone V SoC development board, board configuration, peripherals, and pin assignments. For this processor, the most relevant sections are **3.6.1** (push-buttons and slide switches) and **3.6.2** (seven-segment displays).
 
 The manual remains the intellectual property of its publisher; check redistribution permissions if making the repository public.
 
