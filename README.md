@@ -7,7 +7,7 @@ Developed from the **ELEC1313 Digital Systems / D11 microprocessor laboratory** 
 > **Verification status:** The baseline and extended processor programs described below passed their respective **Icarus Verilog simulations**. The photographs and video document an **earlier laboratory implementation** on the Terasic DE1-SoC; the later XOR/decryption extensions have **not** been tested on the physical FPGA board.
 
 <p align="center">
-  <img src="images/hardware/fpga-board-running.JPG" alt="Terasic DE1-SoC FPGA board displaying 02 during the original laboratory" width="760">
+  <img src="images/hardware/fpga-board-running.JPG" alt="Terasic DE1-SoC FPGA board displaying 02 during the original laboratory" width="520">
 </p>
 
 ## Highlights
@@ -118,6 +118,8 @@ FPGA-Microprocessor-SystemVerilog/
 │       ├── cpu2-validation.png
 │       ├── cpu3-xor-operation.png
 │       └── cpu3-final-result.png
+├── doc/
+│   └── DE1_SoC_User_Manual(3).pdf # Terasic board reference
 ├── build/                       # Generated files; do not commit
 └── README.md
 ```
@@ -285,13 +287,15 @@ The round-trip test confirms this property by decrypting all eight values and re
 The original processor was exercised on the **Terasic DE1-SoC (Cyclone V SoC FPGA)** in the university laboratory. The photographs show the earlier hardware revision and an active two-digit seven-segment display.
 
 <p align="center">
-  <img src="images/hardware/fpga-board-zoomout.jpeg" alt="Original DE1-SoC laboratory setup with USB and power connected" width="740">
+  <img src="images/hardware/fpga-board-zoomout.jpeg" alt="Original DE1-SoC laboratory setup with USB and power connected" width="500">
 </p>
 
 <details>
 <summary>Closer view of the running board</summary>
 
-![Original DE1-SoC board displaying 02](images/hardware/fpga-board-running.JPG)
+<p align="center">
+  <img src="images/hardware/fpga-board-running.JPG" alt="Closer view of the original DE1-SoC board displaying 02" width="430">
+</p>
 
 </details>
 
@@ -300,6 +304,12 @@ The original processor was exercised on the **Terasic DE1-SoC (Cyclone V SoC FPG
 **[Watch the original FPGA lab video (MOV)](images/hardware/fpga-clock-demo.MOV)** — shows the push-button being used and the seven-segment value changing. GitHub may offer a download instead of inline playback for `.MOV` files.
 
 > The photographs and video are from an **earlier board-based implementation**. The expanded XOR instructions, eight-character decryption program, and round-trip tests were subsequently **verified in simulation**; the latest version has **not** been programmed onto the DE1-SoC for a new hardware test.
+
+## Board reference documentation
+
+The repository includes the manufacturer's **[Terasic DE1-SoC User Manual (PDF)](doc/DE1_SoC_User_Manual%283%29.pdf)** in the `doc/` folder. It is a hardware reference, not project-authored documentation. It covers the Cyclone V SoC development board, board configuration, peripherals, and pin assignments. For this processor, the most relevant sections are **3.6.1** (push-buttons and slide switches) and **3.6.2** (seven-segment displays).
+
+The manual remains the intellectual property of its publisher; check redistribution permissions if making the repository public.
 
 ## Notes and limitations
 
