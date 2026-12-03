@@ -318,9 +318,3 @@ The manual remains the intellectual property of its publisher; check redistribut
 - The ciphertext initialisation in `dmem_decrypt.sv` has been tested in simulation; its FPGA synthesis and board behaviour have not been checked in this repository.
 - Early display register values can appear as `XX` in waveforms until the program first writes to address 30; the later defined output is what the decryption test checks.
 - The documentation and code are intended for educational purposes and technical demonstration.
-
-## Attribution
-
-The starting microprocessor modules and original author headers are credited to **Mark Zwolinski**, School of Electronics and Computer Science, **University of Southampton**. This repository documents subsequent coursework-based modifications, additional instruction-memory programs, self-checking tests, decryption examples, simulation tooling, and visualisation.
-
-Original attribution headers have been retained in the university-derived source files. Before publicly redistributing university-provided teaching materials or complete exercise solutions, check the applicable course and institutional sharing permissions.
