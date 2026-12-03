@@ -36,6 +36,11 @@ logic [WORD_W-1:0] switches;
 
 cpu2 #(.WORD_W(WORD_W), .OP_W(OP_W)) c1 (.*);
 
+initial begin
+    $dumpfile("build/cpu2_validation.vcd");
+    $dumpvars(0, test_cpu2);
+end
+
 initial clock = 1'b0;
 
 always

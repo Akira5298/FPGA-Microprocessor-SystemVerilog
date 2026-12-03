@@ -21,6 +21,11 @@ integer i;
 
 cpu3 #(.WORD_W(WORD_W), .OP_W(OP_W)) c3 (.*);
 
+initial begin
+    $dumpfile("build/cpu3_decrypt.vcd");
+    $dumpvars(0, test_cpu3_decrypt);
+end
+
 // Clock
 initial clock = 1'b0;
 

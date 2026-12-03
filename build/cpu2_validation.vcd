@@ -1,0 +1,495 @@
+$date
+	Thu Dec  3 15:41:55 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module test_cpu2 $end
+$var wire 7 ! disp1 [6:0] $end
+$var wire 7 " disp0 [6:0] $end
+$var parameter 32 # OP_W $end
+$var parameter 32 $ WORD_W $end
+$var reg 1 % clock $end
+$var reg 1 & n_reset $end
+$var reg 8 ' switches [7:0] $end
+$scope module c1 $end
+$var wire 1 % clock $end
+$var wire 1 & n_reset $end
+$var wire 8 ( switches [7:0] $end
+$var wire 1 ) z_flag $end
+$var wire 5 * operand [4:0] $end
+$var wire 3 + op [2:0] $end
+$var wire 1 , load_REG $end
+$var wire 1 - load_PC $end
+$var wire 1 . load_IR $end
+$var wire 7 / disp1 [6:0] $end
+$var wire 7 0 disp0 [6:0] $end
+$var wire 8 1 digits [7:0] $end
+$var wire 8 2 Wdata [7:0] $end
+$var wire 1 3 WE $end
+$var wire 8 4 Sdata [7:0] $end
+$var wire 8 5 Mdata [7:0] $end
+$var wire 8 6 Idata [7:0] $end
+$var wire 5 7 Iaddress [4:0] $end
+$var wire 1 8 INC_PC $end
+$var wire 1 9 IMM $end
+$var wire 1 : ALU_sub $end
+$var wire 1 ; ALU_add $end
+$var wire 1 < ALU_REG $end
+$var parameter 32 = OP_W $end
+$var parameter 32 > WORD_W $end
+$var reg 8 ? Adata [7:0] $end
+$var reg 5 @ Daddress [4:0] $end
+$var reg 8 A Rdata [7:0] $end
+$var reg 5 B branchaddr [4:0] $end
+$scope module alu0 $end
+$var wire 8 C Adata [7:0] $end
+$var wire 1 % clock $end
+$var wire 1 & n_reset $end
+$var wire 1 , load_REG $end
+$var wire 1 : ALU_sub $end
+$var wire 1 ; ALU_add $end
+$var wire 1 < ALU_REG $end
+$var parameter 32 D WORD_W $end
+$var reg 8 E Wdata [7:0] $end
+$var reg 1 ) z_flag $end
+$upscope $end
+$scope module buf0 $end
+$var wire 1 % clock $end
+$var wire 8 F switches [7:0] $end
+$var parameter 32 G OP_W $end
+$var parameter 32 H WORD_W $end
+$var reg 8 I Sdata [7:0] $end
+$upscope $end
+$scope module d0 $end
+$var wire 4 J digit [3:0] $end
+$var reg 7 K seg [6:0] $end
+$upscope $end
+$scope module d1 $end
+$var wire 4 L digit [3:0] $end
+$var reg 7 M seg [6:0] $end
+$upscope $end
+$scope module decoder0 $end
+$var wire 1 % clock $end
+$var wire 1 & n_reset $end
+$var wire 1 ) z_flag $end
+$var wire 3 N op [2:0] $end
+$var parameter 32 O OP_W $end
+$var reg 1 < ALU_REG $end
+$var reg 1 ; ALU_add $end
+$var reg 1 : ALU_sub $end
+$var reg 1 9 IMM $end
+$var reg 1 8 INC_PC $end
+$var reg 1 P Next_State $end
+$var reg 1 Q Present_State $end
+$var reg 1 3 WE $end
+$var reg 1 . load_IR $end
+$var reg 1 - load_PC $end
+$var reg 1 , load_REG $end
+$scope begin com $end
+$upscope $end
+$scope begin seq $end
+$upscope $end
+$upscope $end
+$scope module dmem0 $end
+$var wire 5 R Daddress [4:0] $end
+$var wire 1 3 WE $end
+$var wire 8 S Wdata [7:0] $end
+$var wire 1 % clock $end
+$var parameter 32 T OP_W $end
+$var parameter 32 U WORD_W $end
+$var reg 8 V Mdata [7:0] $end
+$upscope $end
+$scope module imem0 $end
+$var wire 5 W Iaddress [4:0] $end
+$var parameter 32 X OP_W $end
+$var parameter 32 Y WORD_W $end
+$var reg 8 Z Idata [7:0] $end
+$upscope $end
+$scope module ir0 $end
+$var wire 8 [ Idata [7:0] $end
+$var wire 1 % clock $end
+$var wire 1 . load_IR $end
+$var wire 1 & n_reset $end
+$var parameter 32 \ OP_W $end
+$var parameter 32 ] WORD_W $end
+$var reg 8 ^ instr_reg [7:0] $end
+$var reg 3 _ op [2:0] $end
+$var reg 5 ` operand [4:0] $end
+$upscope $end
+$scope module pc0 $end
+$var wire 1 8 INC_PC $end
+$var wire 5 a branchaddr [4:0] $end
+$var wire 1 % clock $end
+$var wire 1 - load_PC $end
+$var wire 1 & n_reset $end
+$var parameter 32 b OP_W $end
+$var parameter 32 c WORD_W $end
+$var reg 5 d Iaddress [4:0] $end
+$upscope $end
+$scope module reg0 $end
+$var wire 1 e WE $end
+$var wire 8 f Wdata [7:0] $end
+$var wire 1 % clock $end
+$var parameter 32 g OP_W $end
+$var parameter 32 h WORD_W $end
+$var reg 8 i digits [7:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1000 h
+b11 g
+b1000 c
+b11 b
+b1000 ]
+b11 \
+b1000 Y
+b11 X
+b1000 U
+b11 T
+b11 O
+b1000 H
+b11 G
+b1000 D
+b1000 >
+b11 =
+b1000 $
+b11 #
+$end
+#0
+$dumpvars
+bx i
+bx f
+0e
+bx d
+bx a
+bx `
+bx _
+bx ^
+b0 [
+b0 Z
+bx W
+bx V
+bx S
+bx R
+xQ
+xP
+bx N
+b1111111 M
+bx L
+b1111111 K
+bx J
+bx I
+b11 F
+bx E
+bx C
+bx B
+bx A
+bx @
+bx ?
+0<
+0;
+0:
+09
+08
+bx 7
+b0 6
+bx 5
+bx 4
+03
+bx 2
+bx 1
+b1111111 0
+b1111111 /
+0.
+0-
+0,
+bx +
+bx *
+0)
+b11 (
+b11 '
+1&
+0%
+b1111111 "
+b1111111 !
+$end
+#1000
+b0 @
+b0 R
+b0 B
+b0 a
+1P
+1.
+b11111 6
+b11111 Z
+b11111 [
+b0 +
+b0 N
+b0 _
+b0 *
+b0 `
+1)
+0Q
+b0 7
+b0 W
+b0 d
+b0 ^
+b0 2
+b0 E
+b0 S
+b0 f
+0&
+#3000
+1&
+#10000
+b11 ?
+b11 C
+b11 A
+b11111 @
+b11111 R
+b11111 B
+b11111 a
+0P
+1,
+18
+1-
+0.
+b11111 *
+b11111 `
+1Q
+b11111 ^
+b11 4
+b11 I
+1%
+#20000
+0%
+#30000
+1P
+1.
+0-
+08
+0,
+b111101 6
+b111101 Z
+b111101 [
+0)
+0Q
+b1 7
+b1 W
+b1 d
+b11 2
+b11 E
+b11 S
+b11 f
+1%
+#40000
+0%
+#50000
+bx ?
+bx C
+bx A
+b11101 @
+b11101 R
+b11101 B
+b11101 a
+0P
+13
+18
+1-
+0.
+b1 +
+b1 N
+b1 _
+b11101 *
+b11101 `
+1Q
+b111101 ^
+1%
+#60000
+0%
+#70000
+b11 ?
+b11 C
+b11 A
+1P
+1.
+03
+0-
+08
+b11111 6
+b11111 Z
+b11111 [
+b11 5
+b11 V
+0Q
+b10 7
+b10 W
+b10 d
+1%
+#75000
+b101 '
+b101 (
+b101 F
+#80000
+0%
+#90000
+b101 ?
+b101 C
+bx 5
+bx V
+b101 A
+b11111 @
+b11111 R
+b11111 B
+b11111 a
+0P
+1,
+18
+1-
+0.
+b0 +
+b0 N
+b0 _
+b11111 *
+b11111 `
+1Q
+b11111 ^
+b101 4
+b101 I
+1%
+#100000
+0%
+#110000
+1P
+1.
+0-
+08
+0,
+b1011101 6
+b1011101 Z
+b1011101 [
+0Q
+b11 7
+b11 W
+b11 d
+b101 2
+b101 E
+b101 S
+b101 f
+1%
+#120000
+0%
+#130000
+b11 ?
+b11 C
+b11 5
+b11 V
+b11 A
+b11101 @
+b11101 R
+b11101 B
+b11101 a
+0P
+1;
+1<
+1,
+18
+1-
+0.
+b10 +
+b10 N
+b10 _
+b11101 *
+b11101 `
+1Q
+b1011101 ^
+1%
+#140000
+0%
+#150000
+1P
+1.
+0-
+08
+0;
+0<
+0,
+b111110 6
+b111110 Z
+b111110 [
+0Q
+b100 7
+b100 W
+b100 d
+b1000 2
+b1000 E
+b1000 S
+b1000 f
+1%
+#160000
+0%
+#170000
+bx ?
+bx C
+1e
+bx A
+bx 5
+bx V
+b11110 @
+b11110 R
+b11110 B
+b11110 a
+0P
+13
+18
+1-
+0.
+b1 +
+b1 N
+b1 _
+b11110 *
+b11110 `
+1Q
+b111110 ^
+1%
+#180000
+0%
+#190000
+b1000 ?
+b1000 C
+0e
+b1000000 !
+b1000000 /
+b1000000 M
+b0 "
+b0 0
+b0 K
+b1000 A
+1P
+1.
+03
+0-
+08
+b10000000 6
+b10000000 Z
+b10000000 [
+b0 L
+b1000 J
+b1000 5
+b1000 V
+0Q
+b101 7
+b101 W
+b101 d
+b1000 1
+b1000 i
+1%
+#200000
+0%
