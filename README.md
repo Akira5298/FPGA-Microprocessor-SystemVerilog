@@ -28,7 +28,7 @@ The CPU is built from small SystemVerilog modules for the program counter, instr
   <img src="images/architecture/cpu3-architecture.png" alt="Functional CPU3 architecture showing the instruction path, ALU, data memory, switches and seven-segment output" width="510">
 </p>
 
-*Functional datapath overview, not a post-synthesis or gate-level schematic.* [Alternative simplified diagram (SVG)](images/architecture/cpu3-simplified-architecture.svg).
+*Functional datapath overview, not a post-synthesis or gate-level schematic.*
 
 ### Instruction format
 
@@ -109,8 +109,15 @@ FPGA-Microprocessor-SystemVerilog/
 │   └── find_xor_key.py
 ├── images/
 │   ├── architecture/
+│   │   └── cpu3-architecture.png
 │   ├── hardware/
+│   │   ├── fpga-board-running.JPG
+│   │   ├── fpga-board-zoomout.jpeg
+│   │   └── fpga-clock-demo.MOV
 │   └── simulations/
+│       ├── cpu2-validation.png
+│       ├── cpu3-xor-operation.png
+│       └── cpu3-final-result.png
 ├── build/                       # Generated files; do not commit
 └── README.md
 ```
@@ -237,19 +244,19 @@ These results reflect the supplied simulation runs and testbench assertions; the
 
 The following waveform shows CPU2 calculating `3 + 5` and writing **`0x08`** to mapped display address `0x1E`.
 
-![CPU2 simulation: memory-mapped addition, with digits changing to 08](images/simulations/cpu2-validation.webp)
+![CPU2 simulation: memory-mapped addition, with digits changing to 08](images/simulations/cpu2-validation.png)
 
 ### CPU3: direct-memory XOR
 
 The CPU3 waveform shows `ALU_xor` asserted for an XOR instruction. With ciphertext `0x0F` and the key `0x0A`, the ALU produces **`0x05`**, which is then stored to the next result address.
 
-![CPU3 XOR execution waveform: ALU_xor, Wdata, Daddress and WE](images/simulations/cpu3-xor-operation.webp)
+![CPU3 XOR execution waveform: ALU_xor, Wdata, Daddress and WE](images/simulations/cpu3-xor-operation.png)
 
 ### CPU3: completed decryption
 
 The end-of-program waveform shows a write to mapped output address `0x1E` and `digits` changing from unknown (`XX`) to **`0x01`**, representing the final decrypted character `a`.
 
-![CPU3 decryption waveform: final display value 01](images/simulations/cpu3-final-result.webp)
+![CPU3 decryption waveform: final display value 01](images/simulations/cpu3-final-result.png)
 
 ## XOR decryption challenge
 
@@ -290,7 +297,7 @@ The original processor was exercised on the **Terasic DE1-SoC (Cyclone V SoC FPG
 
 ### Push-button and display demonstration
 
-**[Watch the original FPGA lab video (MOV)](images/hardware/fpga-clock-demo.MOV)** — shows the push-button being used and the seven-segment value changing.
+**[Watch the original FPGA lab video (MOV)](images/hardware/fpga-clock-demo.MOV)** — shows the push-button being used and the seven-segment value changing. GitHub may offer a download instead of inline playback for `.MOV` files.
 
 > The photographs and video are from an **earlier board-based implementation**. The expanded XOR instructions, eight-character decryption program, and round-trip tests were subsequently **verified in simulation**; the latest version has **not** been programmed onto the DE1-SoC for a new hardware test.
 
